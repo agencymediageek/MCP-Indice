@@ -1,0 +1,157 @@
+{
+  "schema": "MCP-indice/v1",
+  "org": "agencymediageek",
+  "last_updated": "2026-12-17T12:00Z",
+  "description": "Índice central de todos os projetos CWB — mapeia apelido -> repos, branch de handshake, dominio e status.",
+
+  "projects": {
+
+    "WEB": {
+      "category": "Web Engine Builder (SaaS)",
+      "domains": ["web.cwb.plus"],
+      "repo_map": {
+        "web-src":              {"repo": "web-src",              "branch": "main",       "status": "in-progress"},
+        "web-server":           {"repo": "web-server",           "branch": "main",       "status": "in-progress"},
+        "web-vendor":           {"repo": "web-vendor",           "branch": "main",       "status": "in-progress"},
+        "web-tests":            {"repo": "web-tests",            "branch": "main",       "status": "in-progress"},
+        "web-public":           {"repo": "web-public",           "branch": "main",       "status": "production"},
+        "web-design-system":    {"repo": "web-design-system",    "branch": "main",       "status": "production"},
+        "web-runtime-resources":{"repo": "web-runtime-resources","branch": "main",       "status": "production"},
+        "apps-web-builder":     {"repo": "techsites-editor-manifesto", "branch": "main",   "status": "in-progress"},
+        "web-product-onepage":  {"repo": "onepage-network",      "branch": "main",       "status": "production"},
+        "web-product-influencer":{"repo": "matrix-cwb-universal","branch": "main",       "status": "in-progress"},
+        "web-product-vitrine":  {"repo": "matrix-cwb-universal","branch": "main",       "status": "production"},
+        "web-product-siteapp":  {"repo": "techsites-pwa-manifesto", "branch": "main",    "status": "production"}
+      },
+      "operations": [
+        "operations-web-commercial-opening",
+        "operations-web-release-validation",
+        "operations-web-purchase-clarity",
+        "operations-web-owner-pix",
+        "operations-web-pix-refinement"
+      ]
+    },
+
+    "AGENCIA": {
+      "category": "Agencia Digital CWB (PWA + Editor)",
+      "domains": ["agencia.cwb.plus"],
+      "repo_map": {
+        "agency-src":             {"repo": "agencia-digital-cwb", "branch": "main",     "status": "production"},
+        "agency-server":          {"repo": "build-cwb-plus",      "branch": "main",     "status": "production"},
+        "agency-vendor":          {"repo": "agencia-digital-cwb", "branch": "main",     "status": "production"},
+        "agency-public":          {"repo": "agencia-digital-cwb", "branch": "main",     "status": "production"},
+        "agency-design-system":   {"repo": "cwb-portfolio-revisions", "branch": "main", "status": "production"},
+        "agency-runtime-resources":{"repo": "agencia-digital-cwb", "branch": "main",    "status": "production"},
+        "apps-agencia-engine":    {"repo": "agencia-digital-cwb", "branch": "main",     "status": "production"},
+        "apps-agencia-cwb":       {"repo": "digitalcwb-platform", "branch": "main",     "status": "production"},
+        "apps-cwb-onepage":       {"repo": "cwb-onepage-matriz",  "branch": "main",     "status": "production"},
+        "ops-agency-isolation":   {"repo": "cwb-apps-agencia",    "branch": "main",     "status": "homologation"},
+        "pilots-agency":          {"repo": "piloto-curitiba-sites-trial", "branch": "main", "status": "pilot"}
+      },
+      "models": {
+        "veterinaria":       {"repo": "template-veterinaria",      "domain": null,               "status": "template"},
+        "barbearia":         {"repo": "template-barbearia",        "domain": null,               "status": "template"},
+        "perfumaria":        {"repo": "template-perfumaria",       "domain": null,               "status": "template"},
+        "joalheria":         {"repo": "template-joalheria",        "domain": null,               "status": "template"},
+        "materiais":         {"repo": "template-materiais",        "domain": null,               "status": "template"},
+        "coworking":         {"repo": "template-coworking",        "domain": null,               "status": "template"},
+        "eventos":           {"repo": "template-eventos",          "domain": null,               "status": "template"},
+        "paisagismo":        {"repo": "template-paisagismo",       "domain": null,               "status": "template"},
+        "limpeza":           {"repo": "template-limpeza",          "domain": null,               "status": "template"},
+        "informatica":       {"repo": "template-informatica",      "domain": null,               "status": "template"},
+        "bicicletaria":      {"repo": "template-bicicletaria",     "domain": null,               "status": "template"},
+        "lavanderia":        {"repo": "template-lavanderia",       "domain": null,               "status": "template"},
+        "otica":             {"repo": "template-optica",           "domain": null,               "status": "template"},
+        "viagens":           {"repo": "template-viagens",          "domain": null,               "status": "template"},
+        "moda":              {"repo": "template-moda",             "domain": null,               "status": "template"},
+        "moveis":            {"repo": "template-moveis",           "domain": null,               "status": "template"},
+        "padaria":           {"repo": "template-padaria",          "domain": null,               "status": "template"},
+        "cafeteria":         {"repo": "template-cafeteria",        "domain": null,               "status": "template"},
+        "fotografia":        {"repo": "template-fotografia",       "domain": null,               "status": "template"},
+        "floricultura":      {"repo": "template-floricultura",     "domain": null,               "status": "template"},
+        "idiomas":           {"repo": "template-idiomas",          "domain": null,               "status": "template"},
+        "arquitetura":       {"repo": "template-arquitetura",      "domain": null,               "status": "template"},
+        "contabilidade":     {"repo": "template-contabilidade",    "domain": null,               "status": "template"},
+        "oficina":           {"repo": "template-oficina",          "domain": null,               "status": "template"},
+        "petshop":           {"repo": "template-petshop",          "domain": null,               "status": "template"},
+        "salao":             {"repo": "template-salao",            "domain": null,               "status": "template"},
+        "restaurante":       {"repo": "cwb-restaurante-matriz",    "domain": "restaurante.cwb.plus", "status": "production"},
+        "imobiliaria":       {"repo": "template-imobiliaria",      "domain": null,               "status": "template"},
+        "hotel":             {"repo": "template-hotel",            "domain": null,               "status": "template"},
+        "odontologia":       {"repo": "template-odontologia",      "domain": null,               "status": "template"},
+        "advocacia":         {"repo": "template-advocacia",        "domain": null,               "status": "template"},
+        "academia":          {"repo": "template-academia",         "domain": null,               "status": "template"}
+      }
+    },
+
+    "HERMES": {
+      "category": "Hermes Agent Platform",
+      "domains": ["hermes.waas.host", "api.hermes.waas.host"],
+      "repo_map": {
+        "hermes-panel":       {"repo": "hermes",              "branch": "main",    "status": "production"},
+        "control-plane":      {"repo": "turbohermes",         "branch": "main",    "status": "production"},
+        "hcm":                {"repo": "hermes-hcm",          "branch": "main",    "status": "development"},
+        "manifestos-v5":      {"repo": "hermes-manifestos-v5","branch": "main",    "status": "active"}
+      }
+    },
+
+    "DIRECTORY": {
+      "category": "Directory Builder (places.guide / guia.cwb.plus)",
+      "domains": ["places.guide", "guia.cwb.plus"],
+      "repo_map": {
+        "directory-source":       {"repo": "directory-builder-source",         "branch": "main",     "status": "production"},
+        "directory-saas-network": {"repo": "DIRECTORY-BUILDER-SAAS-NETWORK",  "branch": "main",     "status": "production"},
+        "directory-matriz":       {"repo": "cwb-directory-matriz",            "branch": "main",     "status": "production"},
+        "directory-templates":    {"repo": "mylisting-reference",             "branch": "main",     "status": "reference"},
+        "workflows":              {"repo": "directory-hermes-workflows",       "branch": "main",     "status": "production"},
+        "guiacwb":                {"repo": "GUIA-CWB-DIRECTORY",              "branch": "main",     "status": "production"}
+      }
+    },
+
+    "TECHSITES": {
+      "category": "TechSites Builder & Editor",
+      "domains": ["techsites.cwb.plus"],
+      "repo_map": {
+        "builder":    {"repo": "TechSites-Builder",   "branch": "main", "status": "production"},
+        "editor":     {"repo": "techsites-editor-manifesto", "branch": "main", "status": "production"},
+        "editor-advanced": {"repo": "techsites-editor-advanced-manifesto", "branch": "main", "status": "in-progress"},
+        "pwa":        {"repo": "techsites-pwa-manifesto", "branch": "main", "status": "production"},
+        "global":     {"repo": "techsites-manifesto",  "branch": "main",  "status": "production"},
+        "wysiwyg":    {"repo": "wysiwyg-modo-expert",  "branch": "main",  "status": "production"},
+        "directory":  {"repo": "tecsites-directory",    "branch": "main",  "status": "production"}
+      }
+    },
+
+    "INFRA": {
+      "category": "Plataforma Infraestrutural",
+      "domains": ["cwb.plus", "waas.host"],
+      "repo_map": {
+        "admin":    {"repo": "admin-cwb-plus",  "branch": "main", "status": "production"},
+        "build":    {"repo": "build-cwb-plus",  "branch": "main", "status": "production"},
+        "chatbot":  {"repo": "cwb-chatbot-manifesto-v4", "branch": "main", "status": "production"},
+        "onpage-network": {"repo": "onepage-network", "branch": "main", "status": "production"},
+        "vendorame": {"repo": "vendare-me",    "branch": "main",  "status": "production"},
+        "wordpress": {"repo": "WP-TechSites",   "branch": "main",  "status": "production"}
+      }
+    },
+
+    "AI": {
+      "category": "Produtos Independentes de IA",
+      "domains": [],
+      "repo_map": {
+        "ai-suite": {"repo": "AI-SUITE",    "branch": "main", "status": "production"},
+        "apex":     {"repo": "APEX",        "branch": "main", "status": "in-progress"}
+      }
+    },
+
+    "OTHER": {
+      "category": "Repositorios Operacionais / Sandbox",
+      "domains": [],
+      "repo_map": {
+        "site-seed-forge":  {"repo": "site-seed-forge", "branch": "main", "status": "experimental"},
+        "runok":            {"repo": "runok",           "branch": "main", "status": "experimental"},
+        "snapshot-showcase-shine": {"repo": "snapshot-showcase-shine", "branch": "main", "status": "archive"}
+      }
+    }
+  }
+}
